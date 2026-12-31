@@ -4,6 +4,6 @@ The Power BI dashboard file is hosted on Google Drive because of GitHub's browse
 
 **Download Power BI Dashboard:**
 
-[Click here to download the Banking Performance Dashboard (.pbix)](https://drive.google.com/drive/folders/1_3F6baPVOrbLbcvoVJgZZLuW131lZKju)
+[Click here to download the Banking Performance Dashboard (.pbix)](https://drive.google.com/file/d/1IuDzVGSTgX399qY3PYjCeSIr3iK0I_64/view?usp=sharing)
 
 **Dashboard Preview:** See `Banking_Dashboard_Preview.pdf` in this folder.
